@@ -85,7 +85,7 @@ public class ApplicationConfiguration {
 
   @Bean
   public MongoSDDao getMongoSDDao(){
-    return new MongoSDDao(mongoClient, properties.getMongoDatabaseName(), false);
+    return new MongoSDDao(mongoClient, properties.getMongoDatabaseName(), true);
   }
 
   @Bean
