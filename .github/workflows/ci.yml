@@ -11,7 +11,7 @@ concurrency:
 jobs:
   ci:
 #    uses: europeana/metis-actions/.github/workflows/ci.yml@main
-    uses: europeana/metis-actions/.github/workflows/ci.yml@main
+    uses: europeana/metis-actions/.github/workflows/ci.yml@304dd313eac286a8ad0a59b9261c91d690ceddcc
     with:
       sonar_organization: europeana
       sonar_project_key: europeana_statistics-dashboard-backend
@@ -20,7 +20,7 @@ jobs:
 
   docker-build_metis-statistics-dashboard:
     needs: ci
-    uses: europeana/metis-actions/.github/workflows/docker-build-push.yml@main
+    uses: europeana/metis-actions/.github/workflows/docker-build-push.yml@304dd313eac286a8ad0a59b9261c91d690ceddcc
     with:
       docker-organization: europeana
       docker-image-name: metis-statistics-dashboard
@@ -31,7 +31,7 @@ jobs:
 
   docker-build_metis-statistics-dashboard-worker:
     needs: ci
-    uses: europeana/metis-actions/.github/workflows/docker-build-push.yml@main
+    uses: europeana/metis-actions/.github/workflows/docker-build-push.yml@304dd313eac286a8ad0a59b9261c91d690ceddcc
     with:
       docker-organization: europeana
       docker-image-name: metis-statistics-dashboard-worker
