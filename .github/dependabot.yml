@@ -4,3 +4,9 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+  - package-ecosystem: "docker"
+    directories:
+      - "/statistics-dashboard-rest"
+      - "/statistics-dashboard-worker"
+    schedule:
+      interval: "weekly"
